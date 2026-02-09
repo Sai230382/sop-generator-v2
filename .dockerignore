@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+.env*
+data
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+README.md
